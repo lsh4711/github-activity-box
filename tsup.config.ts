@@ -8,4 +8,8 @@ export default defineConfig({
     loader: {
         '.graphql': 'text',
     },
+    noExternal: [/.*/],
+    banner: {
+        js: "const require = process.getBuiltinModule('node:module').createRequire(import.meta.url);",
+    },
 })
