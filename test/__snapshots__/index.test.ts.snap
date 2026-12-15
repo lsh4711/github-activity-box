@@ -20,7 +20,22 @@ exports[`activity-box > should exclude repos listed in \`EXCLUDE_REPO\` 1`] = `
 🎉 Merged: PR #32 in clippy/take-over-github
 ❗️ Open: issue #35 in clippy/really-really-really-really-rea...
 ❗️ Closed: issue #27 in clippy/take-over-github
-💪 Open: PR #38 in clippy/take-over-github",
+💪 Open: PR #38 in clippy/take-over-github
+❌ Closed: PR #30 in clippy/really-really-really-really-reall...
+❌ Closed: PR #26 in clippy/take-over-github
+❗️ Open: issue #31 in clippy/take-over-github
+🎉 Merged: PR #21 in clippy/take-over-github
+❗️ Open: issue #22 in clippy/really-really-really-really-rea...
+❗️ Closed: issue #15 in clippy/take-over-github
+❗️ Closed: issue #10 in clippy/really-really-really-really-r...
+❗️ Open: issue #18 in clippy/take-over-github
+💪 Open: PR #17 in clippy/really-really-really-really-really...
+🎉 Merged: PR #12 in clippy/take-over-github
+❌ Closed: PR #7 in clippy/really-really-really-really-really...
+❗️ Open: issue #3 in clippy/take-over-github
+❗️ Open: issue #2 in clippy/take-over-github
+❗️ Closed: issue #1 in clippy/take-over-github
+💪 Open: PR #5 in clippy/take-over-github",
   "description": undefined,
 }
 `;
@@ -33,7 +48,12 @@ exports[`activity-box > should respect the \`ACTIVITY_TYPE\` filter 1`] = `
 ❗️ Closed: issue #27 in clippy/take-over-github
 ❗️ Open: issue #31 in clippy/take-over-github
 ❗️ Open: issue #22 in clippy/really-really-really-really-rea...
-❗️ Closed: issue #15 in clippy/take-over-github",
+❗️ Closed: issue #15 in clippy/take-over-github
+❗️ Closed: issue #10 in clippy/really-really-really-really-r...
+❗️ Open: issue #18 in clippy/take-over-github
+❗️ Open: issue #3 in clippy/take-over-github
+❗️ Open: issue #2 in clippy/take-over-github
+❗️ Closed: issue #1 in clippy/take-over-github",
   "description": undefined,
 }
 `;
@@ -44,7 +64,23 @@ exports[`activity-box > should update the Gist with the expected string 1`] = `
 🎉 Merged: PR #32 in clippy/take-over-github
 ❗️ Open: issue #35 in clippy/really-really-really-really-rea...
 ❗️ Closed: issue #27 in clippy/take-over-github
-💪 Open: PR #50 in clippy/should-be-filtered",
+💪 Open: PR #50 in clippy/should-be-filtered
+💪 Open: PR #38 in clippy/take-over-github
+❌ Closed: PR #30 in clippy/really-really-really-really-reall...
+❌ Closed: PR #26 in clippy/take-over-github
+❗️ Open: issue #31 in clippy/take-over-github
+🎉 Merged: PR #21 in clippy/take-over-github
+❗️ Open: issue #22 in clippy/really-really-really-really-rea...
+❗️ Closed: issue #15 in clippy/take-over-github
+❗️ Closed: issue #10 in clippy/really-really-really-really-r...
+❗️ Open: issue #18 in clippy/take-over-github
+💪 Open: PR #17 in clippy/really-really-really-really-really...
+🎉 Merged: PR #12 in clippy/take-over-github
+❌ Closed: PR #7 in clippy/really-really-really-really-really...
+❗️ Open: issue #3 in clippy/take-over-github
+❗️ Open: issue #2 in clippy/take-over-github
+❗️ Closed: issue #1 in clippy/take-over-github
+💪 Open: PR #5 in clippy/take-over-github",
   "description": undefined,
 }
 `;

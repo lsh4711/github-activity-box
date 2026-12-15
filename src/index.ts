@@ -1,7 +1,7 @@
 import { env } from '@/env'
 import { getIssues, getPRs } from '@/graphql'
 import type { IssueNode, PullRequestNode, SearchNode } from '@/schema'
-import { GistBox, MAX_LENGTH, MAX_LINES } from 'gist-box'
+import { GistBox, MAX_LENGTH } from 'gist-box'
 
 const capitalize = <T extends string>(str: T) =>
     (str.slice(0, 1).toUpperCase() + str.slice(1).toLowerCase()) as Capitalize<Lowercase<T>>
@@ -55,8 +55,6 @@ const getIssuesAndPRs = async (author: string) => {
 const activities = await getIssuesAndPRs(env.GH_USERNAME)
 
 const content = activities
-    // We only have five lines to work with
-    .slice(0, MAX_LINES)
     // Call the serializer to construct a string
     .map((item) => {
         switch (item.type) {

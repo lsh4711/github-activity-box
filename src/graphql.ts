@@ -25,7 +25,7 @@ type IssueType = 'issue' | 'pr'
  */
 const searchIssues = async (author: string, type: IssueType): Promise<SearchResponse> => {
     const response = await graphqlWithAuth(SearchIssues, {
-        searchQuery: `author:${author} is:${type} sort:updated-desc`,
+        searchQuery: `is:${type} is:public author:${author} -user:${author} sort:updated-desc`,
     })
     return SearchResponseSchema.parse(response)
 }
